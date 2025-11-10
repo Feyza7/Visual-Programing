@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "hafta5_1", "hafta5_1\hafta5_1.csproj", "{BFE4DE69-9E30-432A-A401-4EDAA8198840}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BFE4DE69-9E30-432A-A401-4EDAA8198840}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFE4DE69-9E30-432A-A401-4EDAA8198840}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFE4DE69-9E30-432A-A401-4EDAA8198840}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFE4DE69-9E30-432A-A401-4EDAA8198840}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5639FD3E-1410-4A51-9570-59A16754CCA6}
+	EndGlobalSection
+EndGlobal
